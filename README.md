@@ -9,7 +9,7 @@
 - **Programming Language:** C
 
 ## HackerRank Profile
-- **Profile URL:** [Add your HackerRank profile link here]
+- **Profile URL:** [Sriya Samanta](https://www.hackerrank.com/profile/sriyasamanta20)
 
 ## Problems Solved
 
